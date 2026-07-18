@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+body{
+    background-color: rgb(58, 121, 170);
+}
+nav{
+    background-color: rgb(131, 35, 35);
+    padding: 20px;
+}
+nav ul{
+  list-style: none;
+  display:flex ;   
+  justify-content: center;
+}
+nav ul li {
+    margin: 0 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+nav ul li a:hover{
+    color: gold;
+    margin-left: 5px;
+    transition: 0.5s;
+}
+.Pat{
+    text-align: center;
+    padding: 60px 20px;
+}
+.Pat h1{
+     color: #333;
+   font-size: 40px;
+}
+.Pat p{
+    color: #666;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.Prodigy{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    /* background-color: #666; */
+    gap: 20px;
+}
+.joy{
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    background-color: white;
+    width: 300px
+}
+.Joy img{
+width: 100%;
+    height: 200px;
+}
+.joy h3{
+     padding: 5px;
+    font-size: 25px;
+}
+.joy p{
+      font-size: 20px;
+    padding-bottom: 10px;
+
+}
+.joy button{
+    padding: 5px  10px;
+    justify-content: center;
+    margin-bottom: 10px;
+    color: white ;
+    background-color: #333;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.joy button:hover{
+    cursor: pointer;
+    background-color: gold;
+    color: #111;
+    font-size: 20px;
+    transition: 0.5s;
+    margin-right: 8px;
+}
